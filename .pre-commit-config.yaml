@@ -4,10 +4,10 @@ repos:
       hooks:
           - id: trailing-whitespace
     - repo: https://github.com/biomejs/pre-commit
-      rev: v2.6.8
+      rev: v2.6.9
       hooks:
           - id: biome-format
     - repo: https://github.com/jolars/panache-pre-commit
-      rev: v3.19.0
+      rev: v3.20.0
       hooks:
           - id: panache-format
