@@ -8,6 +8,6 @@ repos:
       hooks:
           - id: biome-format
     - repo: https://github.com/jolars/panache-pre-commit
-      rev: v3.21.0
+      rev: v3.21.1
       hooks:
           - id: panache-format
